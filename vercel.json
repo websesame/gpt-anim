@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/animate.js": {
+      "runtime": "nodejs20.x"
+    }
+  }
+}
